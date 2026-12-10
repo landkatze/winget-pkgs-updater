@@ -76,6 +76,11 @@ jobs:
             urls: |
               https://github.com/cryptomator/cryptomator/releases/download/{VERSION}/Cryptomator-{VERSION}-x64.msi|x64
 
+          - identifier: daisy-the-rabbit.SubExtractor
+            repo: daisy-the-rabbit/SubExtractor
+            urls: |
+              https://github.com/daisy-the-rabbit/SubExtractor/releases/download/v{VERSION}/SubExtractor-v{VERSION}.zip|x64
+
           #  x64 + arm64
           - identifier: QGIS.QField
             repo: opengisch/QField
@@ -100,6 +105,12 @@ jobs:
             urls: |
               https://github.com/autobrr/upbrr/releases/download/v{VERSION}/upbrr-gui-v{VERSION}-windows-x64.zip|x64
               https://github.com/autobrr/upbrr/releases/download/v{VERSION}/upbrr-gui-v{VERSION}-windows-arm64.zip|arm64
+
+          - identifier: Rclone.RClone
+            repo: rclone/rclone
+            urls: |
+              https://github.com/rclone/rclone/releases/download/v{VERSION}/rclone-v{VERSION}-windows-amd64.zip|x64
+              https://github.com/rclone/rclone/releases/download/v{VERSION}/rclone-v{VERSION}-windows-arm64.zip|arm64
 
           #  x64 + x86 + arm64
           - identifier: oldj.switchhosts
