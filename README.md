@@ -18,5 +18,5 @@ Scheduled [winget-pkgs](https://github.com/microsoft/winget-pkgs) updater for va
 | `martinrotter.RSSGuard5` | https://github.com/martinrotter/rssguard |
 | `oldj.switchhosts` | https://github.com/oldj/SwitchHosts |
 | `qarmin.krokiet` & `qarmin.krokiet.vulkan` | https://github.com/qarmin/czkawka |
-| `RClone.RClone` | https://github.com/rclone/rclone |
+| `Rclone.Rclone` | https://github.com/rclone/rclone |
 | `QGIS.QField` | https://github.com/opengisch/QField |
