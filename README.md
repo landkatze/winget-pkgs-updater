@@ -8,6 +8,7 @@ Scheduled [winget-pkgs](https://github.com/microsoft/winget-pkgs) updater for va
 | identifier | upstream |
 | --- | --- |
 | `alecdotdev.Markpad` | https://github.com/sftwrdotdev/Markpad |
+| `AmanHarwara.Altus` | https://github.com/amanharwara/altus |
 | `autobrr.mkbrr` | https://github.com/autobrr/mkbrr |
 | `autobrr.upbrr.cli` & `autobrr.upbrr.gui` | https://github.com/autobrr/upbrr |
 | `Blur009.BlurAutoClicker` | https://github.com/Blur009/Blur-AutoClicker |

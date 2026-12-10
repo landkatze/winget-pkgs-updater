@@ -81,6 +81,11 @@ jobs:
             urls: |
               https://github.com/daisy-the-rabbit/SubExtractor/releases/download/v{VERSION}/SubExtractor-v{VERSION}.zip|x64
 
+          - identifier: AmanHarwara.Altus
+            repo: amanharwara/altus
+            urls: |
+              https://github.com/amanharwara/altus/releases/download/{VERSION}/Altus-Setup-{VERSION}.exe|x64
+
           #  x64 + arm64
           - identifier: QGIS.QField
             repo: opengisch/QField
