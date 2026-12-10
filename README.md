@@ -12,9 +12,11 @@ Scheduled [winget-pkgs](https://github.com/microsoft/winget-pkgs) updater for va
 | `autobrr.upbrr.cli` & `autobrr.upbrr.gui` | https://github.com/autobrr/upbrr |
 | `Blur009.BlurAutoClicker` | https://github.com/Blur009/Blur-AutoClicker |
 | `Cryptomator.Cryptomator` | https://github.com/cryptomator/cryptomator |
+| `daisy-the-rabbit.SubExtractor` | https://github.com/daisy-the-rabbit/SubExtractor |
 | `DonutWare.Fladder` | https://github.com/DonutWare/Fladder |
 | `MartinDvorak.MindForger` | https://github.com/dvorka/mindforger |
 | `martinrotter.RSSGuard5` | https://github.com/martinrotter/rssguard |
 | `oldj.switchhosts` | https://github.com/oldj/SwitchHosts |
 | `qarmin.krokiet` & `qarmin.krokiet.vulkan` | https://github.com/qarmin/czkawka |
+| `RClone.RClone` | https://github.com/rclone/rclone |
 | `QGIS.QField` | https://github.com/opengisch/QField |
