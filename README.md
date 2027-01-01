@@ -15,6 +15,7 @@ Scheduled [winget-pkgs](https://github.com/microsoft/winget-pkgs) updater for va
 | `Cryptomator.Cryptomator` | https://github.com/cryptomator/cryptomator |
 | `daisy-the-rabbit.SubExtractor` | https://github.com/daisy-the-rabbit/SubExtractor |
 | `DonutWare.Fladder` | https://github.com/DonutWare/Fladder |
+  `MarcoGomiero.FeedFlow` | https://github.com/prof18/feed-flow |
 | `MartinDvorak.MindForger` | https://github.com/dvorka/mindforger |
 | `martinrotter.RSSGuard5` | https://github.com/martinrotter/rssguard |
 | `oldj.switchhosts` | https://github.com/oldj/SwitchHosts |

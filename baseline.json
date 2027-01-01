@@ -4,7 +4,7 @@
   "files": {
     ".github/dependabot.yml": "5fb74cf53581e86f7299b02c521d0b57901d1fc4b709886be28d7caf53afc75b",
     ".github/workflows/keepalive.yml": "860ca2674332f7d4a5b57b5c8ef14b49a14a151baf3dea28188f532bf6f220a4",
-    ".github/workflows/updater.yml": "43c9ae44debd5497875f49f85f4773f10642379a4273a73395abed3b53a26e21",
-    "README.md": "29a30421d5d39b6002925edf9a4cfbe6074d11313bc9d493fc777e0f8bcaed99"
+    ".github/workflows/updater.yml": "42a56b94252931f0621fdc500ac2d3e8daa873200ce0e7e0a62af2dc3f0faed1",
+    "README.md": "ed519777c6eff2b142759e389d58f16f4046069e141a6b66798f1652fbd919fd"
   }
 }
