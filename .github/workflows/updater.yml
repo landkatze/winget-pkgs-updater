@@ -86,6 +86,11 @@ jobs:
             urls: |
               https://github.com/amanharwara/altus/releases/download/{VERSION}/Altus-Setup-{VERSION}.exe|x64
 
+          - identifier: MarcoGomiero.FeedFlow
+            repo: prof18/feed-flow
+            urls: |
+              https://github.com/prof18/feed-flow/releases/download/{VERSION}-all/FeedFlow-{VERSION}.msi|x64
+
           #  x64 + arm64
           - identifier: QGIS.QField
             repo: opengisch/QField
